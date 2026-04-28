@@ -1,10 +1,5 @@
-// src/middleware/validate.js
 const { validationResult } = require("express-validator");
 
-/**
- * Runs express-validator checks and returns a 422 if any field fails.
- * Place AFTER your validation chain in the route definition.
- */
 function validate(req, res, next) {
   const errors = validationResult(req);
   if (!errors.isEmpty()) {

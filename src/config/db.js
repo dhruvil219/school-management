@@ -1,4 +1,3 @@
-// src/config/db.js
 const mysql = require("mysql2/promise");
 require("dotenv").config();
 
@@ -13,7 +12,6 @@ const pool = mysql.createPool({
   queueLimit: 0,
 });
 
-// Test connection and create table if not exists
 async function initDB() {
   try {
     const conn = await pool.getConnection();

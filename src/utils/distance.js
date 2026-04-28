@@ -1,5 +1,3 @@
-// src/utils/distance.js
-
 /**
  * Haversine formula — calculates the great-circle distance
  * between two points on Earth (in kilometres).

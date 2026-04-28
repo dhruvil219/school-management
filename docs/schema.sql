@@ -1,15 +1,9 @@
--- ─────────────────────────────────────────────
---  School Management — Database Setup Script
--- ─────────────────────────────────────────────
-
--- 1. Create database
 CREATE DATABASE IF NOT EXISTS school_management
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
 USE school_management;
 
--- 2. Create schools table
 CREATE TABLE IF NOT EXISTS schools (
   id          INT           NOT NULL AUTO_INCREMENT,
   name        VARCHAR(255)  NOT NULL,
@@ -20,7 +14,6 @@ CREATE TABLE IF NOT EXISTS schools (
   PRIMARY KEY (id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- 3. Sample seed data (optional)
 INSERT INTO schools (name, address, latitude, longitude) VALUES
   ('Delhi Public School',    'Mathura Road, New Delhi, 110025',    28.5672,  77.2100),
   ('The Doon School',        'Mall Road, Dehradun, Uttarakhand',   30.3165,  78.0322),
