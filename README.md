@@ -226,3 +226,4 @@ Import `docs/postman-collection.json` into Postman:
 | 404  | Route not found                  |
 | 422  | Validation error (see `errors`)  |
 | 500  | Internal server error            |
+# deploy
